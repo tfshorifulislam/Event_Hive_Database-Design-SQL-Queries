@@ -60,7 +60,7 @@ Stores ticket booking information.
 
 ## Entity Relationship Diagram (ERD)
 
-[View EventHive ERD Diagram](https://drive.google.com/file/d/1jv5B7PB5TaWwwRAkX2bkhhCN4KHA0L-q/view?usp=sharing)
+[View EventHive ERD Diagram](https://drive.google.com/file/d/1jY9DU7ssj_UX0Lq1Lo_b2ZTKt-4ArJXm/view?usp=sharing)
 
 ## Database Relationships
 
@@ -114,5 +114,5 @@ Viva video link: **[Add Viva Video Link Here]**
 ## Submission
 
 - **GitHub Repository:** (https://github.com/tfshorifulislam/Event_Hive_Database-Design-SQL-Queries)
-- **ERD Diagram:** [View ERD](https://drive.google.com/file/d/1jv5B7PB5TaWwwRAkX2bkhhCN4KHA0L-q/view?usp=sharing)
+- **ERD Diagram:** [View ERD](https://drive.google.com/file/d/1jY9DU7ssj_UX0Lq1Lo_b2ZTKt-4ArJXm/view?usp=sharing)
 - **Viva Video:** [Add Viva Video Link Here]
