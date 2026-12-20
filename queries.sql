@@ -17,6 +17,11 @@ ON bookings.event_id = events.id
 ORDER BY bookings.id ASC;
 
 
+
+
+
+
+
 -- Events with No Booking History
 
 SELECT
@@ -31,6 +36,11 @@ WHERE bookings.event_id = events.id)
 ORDER BY events.id ASC;
 
 
+
+
+
+
+
 -- Available Tech Events
 
 SELECT
@@ -43,6 +53,14 @@ WHERE events.category = 'tech'
 AND events.available_seats >= 1
 AND events.event_date >= '2027-02-01 09:00:00+06'
 ORDER BY events.event_date ASC, events.id ASC;
+
+
+
+
+
+
+
+
 
 
 -- Ticket Sales and Revenue
